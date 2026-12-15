@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精农虐精牛_有机生态养殖_精牛肉牧场</title>
+<meta name="description" content="精农虐精牛专注有机生态养殖与精牛肉品，自建牧场、严格品控与全程可追溯，为家庭与餐饮客户提供新鲜精牛分割肉。">
+<meta name="keywords" content="精农虐精牛,有机养殖,精牛肉,生态牧场,牛肉礼盒">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="canonical" href="https://www.jingnongnujingniu.com/">
+<meta property="og:title" content="精农虐精牛_有机生态养殖_精牛肉牧场">
+<meta property="og:description" content="精农虐精牛专注有机生态养殖与精牛肉品，自建牧场、严格品控与全程可追溯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精农虐精牛",
+  "url": "https://www.jingnongnujingniu.com/",
+  "description": "精农虐精牛是一家专注有机生态养殖与精牛肉品的牧场品牌，提供可追溯的鲜切精牛肉与牛肉礼盒。",
+  "foundingDate": "2016-04-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "内蒙古",
+    "addressLocality": "呼和浩特",
+    "streetAddress": "托克托县生态牧场大道 8 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-471-820-6600",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://www.jingnongnujingniu.com/news",
+    "https://www.jingnongnujingniu.com/shop"
+  ]
+}
+</script>
+<style>
+:root{
+  --green-900:#173d2c;
+  --green-700:#2f6b4f;
+  --green-500:#4b9070;
+  --green-100:#e6f1eb;
+  --amber:#c8812c;
+  --amber-soft:#f6e6d2;
+  --ink:#1d2621;
+  --ink-soft:#4a5650;
+  --line:#d5e0d9;
+  --bg:#f5f8f6;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(23,61,44,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-700);text-decoration:none}
+a:hover,a:focus-visible{color:var(--amber);text-decoration:underline;outline-offset:3px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--green-900);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--green-900);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--green-700)}
+.logo .dot{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--green-500),var(--green-900));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+nav.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+nav.main-nav a{
+  padding:.45rem .7rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--green-100);color:var(--green-900);text-decoration:none}
+nav.main-nav a:focus-visible{outline:2px solid var(--green-500)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--green-900);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--amber)}
+
+/* hero */
+.hero{
+  background:
+    linear-gradient(105deg,rgba(23,61,44,.92) 0%,rgba(23,61,44,.78) 45%,rgba(47,107,79,.55) 100%),
+    url("https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#eef6f1;padding:clamp(3rem,8vw,6.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:#d6e6dc;margin:0 0 1.6rem}
+.eyebrow{
+  display:inline-block;background:rgba(200,129,44,.22);border:1px solid rgba(246,230,210,.55);
+  color:#f6e6d2;padding:.24rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.12em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.btn-primary{background:var(--amber);color:#2a1a06}
+.btn-primary:hover{background:#e09a3f;color:#2a1a06;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(200,129,44,.35)}
+.btn-ghost{background:transparent;color:#eef6f1;border-color:rgba(238,246,241,.55)}
+.btn-ghost:hover{background:rgba(238,246,241,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{font-size:.9rem;color:#d6e6dc;margin-top:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem}
+.hero-stats b{display:block;font-size:1.25rem;color:#f6e6d2}
+.hero-stats span{font-size:.78rem;color:#bfd6c9;line-height:1.4;display:block}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .5rem;color:var(--green-900);letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.sec-tag{color:var(--amber);font-weight:700;font-size:.85rem;letter-spacing:.16em;display:block;margin-bottom:.3rem}
+.bg-white{background:#fff}
+.bg-tint{background:var(--green-100)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.about-list li{
+  display:flex;gap:.7rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;
+}
+.about-list .num{
+  flex:0 0 auto;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--green-700);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+}
+.about-list strong{display:block;color:var(--green-900)}
+
+/* product filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-900)}
+.chip[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.chip:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.search-box{position:relative}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.92rem;background:#fff;color:var(--ink);width:clamp(160px,26vw,240px);
+}
+.search-box input:focus{outline:2px solid var(--green-500);border-color:var(--green-500)}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--green-500)}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;color:var(--green-900)}
+.card .meta{font-size:.82rem;color:var(--amber);font-weight:700;letter-spacing:.04em}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.mini:hover{border-color:var(--green-500);color:var(--green-900)}
+.mini:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.mini.liked{background:var(--amber-soft);border-color:var(--amber);color:#7a4a10}
+.mini.saved{background:var(--green-100);border-color:var(--green-500);color:var(--green-900)}
+.empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* process */
+.process-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step .idx{font-size:1.9rem;font-weight:800;color:var(--green-100);line-height:1;letter-spacing:-.02em}
+.step h3{margin:.4rem 0 .4rem;font-size:1.02rem;color:var(--green-900)}
+.step p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-main img{aspect-ratio:16/9;object-fit:cover}
+.news-main .pad{padding:1.2rem 1.3rem 1.4rem}
+.news-main h3{margin:.2rem 0 .5rem;font-size:1.25rem;color:var(--green-900)}
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:var(--green-500)}
+.news-item .date{font-size:.78rem;color:var(--amber);font-weight:700;letter-spacing:.06em}
+.news-item h3{margin:.25rem 0 .35rem;font-size:1rem;color:var(--green-900)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--green-500);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--green-900);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--green-700);font-weight:700;line-height:1;
+  transition:transform .2s;
+}
+details.faq[open] summary::after{content:"–"}
+details.faq summary:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+details.faq .ans{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(120deg,var(--green-900),var(--green-700));
+  color:#eef6f1;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.cta p{color:#cfe2d8;margin:0 0 1.2rem}
+.cta-form{display:grid;gap:.7rem}
+.cta-form input{
+  width:100%;border:1px solid rgba(238,246,241,.4);background:rgba(255,255,255,.08);
+  color:#fff;border-radius:10px;padding:.65rem .9rem;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#b8d0c3}
+.cta-form input:focus{outline:2px solid var(--amber);border-color:var(--amber)}
+.form-msg{font-size:.85rem;color:#f6e6d2;min-height:1.2rem}
+
+/* footer */
+footer.site{background:#122e22;color:#b9cfc2;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#b9cfc2}
+footer a:hover{color:#f6e6d2}
+.foot-bottom{
+  border-top:1px solid rgba(185,207,194,.2);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--green-900);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--green-700);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,background .2s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--amber);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 1.1rem 1rem;display:none;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:.7rem .4rem;border-radius:8px}
+  .head-inner{position:relative}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .news-main{order:-1}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;gap:.5rem}
+  .filter-bar{align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="精农虐精牛 首页">
+      <span class="dot" aria-hidden="true">精</span>精农虐精牛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#products">产品系列</a>
+      <a href="#process">养殖标准</a>
+      <a href="#news">牧场动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约参观</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">生态牧场 · 全程可追溯</span>
+        <h1>精农虐精牛：把一头精牛的养殖与分割，做到看得见的认真</h1>
+        <p class="lead">精农虐精牛扎根北方草原与山地牧场，以有机饲草、分区放牧、分级管理为核心，从牛只选育到冷鲜精切，建立完整的养殖档案与品质标准。我们相信，精牛肉的好吃不是运气，而是每个环节都不打折扣的结果。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看精牛肉系列</a>
+          <a class="btn btn-ghost" href="#about">了解牧场来源</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=70" alt="精农虐精牛牧场清晨放牧的牛群与草地" loading="lazy">
+        <p class="cap">清晨六点，精农虐精牛牧场的牛群按分区开始当日放牧。</p>
+        <div class="hero-stats">
+          <div><b>9 年</b><span>自建牧场运营</span></div>
+          <div><b>4 级</b><span>肉质分级体系</span></div>
+          <div><b>100%</b><span>批次可追溯</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">BRAND STORY</span>
+        <h2>精农虐精牛：从一亩草场开始的长期主义</h2>
+        <p>精农虐精牛成立于 2016 年，最初只是托克托县一片 300 亩的试验牧场。我们希望回答一个朴素的问题：为什么同一头牛，不同养法出来的精牛肉，味道会差出一个层级？九年过去，答案写在每一份养殖档案里。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1000&q=70" alt="精农虐精牛养殖基地的牛舍与饲草料区" loading="lazy">
+        </div>
+        <div>
+          <p>精农虐精牛的工作方式可以用四个字概括：慢、稳、准、清。慢，是尊重牛只的生长节律，不催肥、不抢时间；稳，是草料与饮水长期保持稳定供应，减少应激；准，是每一批精牛肉都对应明确的耳标编号与屠宰批次；清，是从圈舍到冷库的清洁流程可查询。</p>
+          <p>在精农虐精牛，养殖不是一个人说了算，而是由营养师、兽医、牧草管理员与分割师共同组成的小组负责。每周一次例会，讨论的是上周的采食量、体重曲线与肉质检测结果。这样的流程看起来笨重，却让精牛肉的品质保持在同一水平线上。</p>
+          <ul class="about-list">
+            <li><span class="num">1</span><div><strong>有机饲草自给</strong>牧场自有草场与青贮窖，饲草来源可追溯到地块。</div></li>
+            <li><span class="num">2</span><div><strong>分区轮牧管理</strong>按草场生长节奏轮换放牧区，避免过度啃食。</div></li>
+            <li><span class="num">3</span><div><strong>应激控制与休息期</strong>运输与屠宰前设置缓冲期，减少应激对肉质的影响。</div></li>
+            <li><span class="num">4</span><div><strong>批次档案公开</strong>客户可凭包装上的批次号查询养殖与检测记录。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PRODUCTS</span>
+        <h2>精农虐精牛精牛肉系列</h2>
+        <p>按部位与用途划分的六类精牛肉产品：家庭日常、火锅、煎烤、炖煮、礼盒与餐饮直供。每一款都标注部位、熟化天数与适宜做法，方便按需挑选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="产品分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="家庭" aria-pressed="false">家庭日常</button>
+          <button class="chip" data-cat="火锅" aria-pressed="false">火锅</button>
+          <button class="chip" data-cat="煎烤" aria-pressed="false">煎烤</button>
+          <button class="chip" data-cat="礼盒" aria-pressed="false">礼盒</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索精牛肉产品，如“牛腩”" aria-label="搜索精牛肉产品">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 6 款产品</p>
+
+      <div class="products" id="productGrid">
+        <article class="card" data-cat="家庭" data-name="精切牛腩">
+          <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛精切牛腩肉块展示" loading="lazy">
+          <div class="card-body">
+            <span class="meta">家庭日常 · 炖煮</span>
+            <h3>精切牛腩</h3>
+            <p>取自腹肋部位，筋膜与瘦肉均匀分布，适合番茄炖、萝卜煲。冷鲜包装，开封即可下锅。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">♥ 点赞 <span>128</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="火锅" data-name="雪花牛上脑">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛雪花牛上脑薄切肉片" loading="lazy">
+          <div class="card-body">
+            <span class="meta">火锅 · 涮切</span>
+            <h3>雪花牛上脑</h3>
+            <p>大理石花纹细密，薄切 2 毫米，入锅十秒即可，口感柔嫩带脂香，适合清汤与菌汤锅底。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="214">♥ 点赞 <span>214</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="煎烤" data-name="谷饲西冷牛排">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛谷饲西冷牛排原切厚切" loading="lazy">
+          <div class="card-body">
+            <span class="meta">煎烤 · 厚切</span>
+            <h3>谷饲西冷牛排</h3>
+            <p>原切厚切 2.5 厘米，熟化 21 天，油边完整。建议炭火或铸铁锅双面煎制，静置后切片。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="176">♥ 点赞 <span>176</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="火锅" data-name="手切牛里脊">
+          <img src="https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛手切牛里脊条状肉品" loading="lazy">
+          <div class="card-body">
+            <span class="meta">火锅 · 手切</span>
+            <h3>手切牛里脊</h3>
+            <p>里脊部位精修无筋，手工分切保留纹理，涮煮不易散，适合追求本味的食客。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="93">♥ 点赞 <span>93</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼盒" data-name="精牛肉礼盒">
+          <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛精牛肉礼盒包装与分割肉组合" loading="lazy">
+          <div class="card-body">
+            <span class="meta">节庆礼盒 · 组合装</span>
+            <h3>精牛肉礼盒</h3>
+            <p>含牛上脑、牛腩、牛肋条与手切里脊四款，冷鲜冰袋配送，附养殖批次卡与做法手册。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="158">♥ 点赞 <span>158</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭" data-name="牛肋条">
+          <img src="https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?auto=format&fit=crop&w=800&q=70" alt="精农虐精牛牛肋条切段真空包装" loading="lazy">
+          <div class="card-body">
+            <span class="meta">家庭日常 · 烤炖两用</span>
+            <h3>牛肋条</h3>
+            <p>肋间肉切段，油脂丰富，炖煮两小时软糯，也适合烧烤刷酱。适合家庭周末聚餐。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="87">♥ 点赞 <span>87</span></button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的精牛肉产品，换个关键词试试，例如“牛排”或“牛腩”。</div>
+    </div>
+  </section>
+
+  <section id="process" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">STANDARD</span>
+        <h2>精农虐精牛的养殖与分割标准</h2>
+        <p>从草场到餐桌，精农虐精牛把一头牛的成长拆成五个可控节点，每个节点都有明确的责任人与记录方式。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step"><div class="idx">01</div><h3>选育与建档</h3><p>进入牧场即建立耳标档案，记录月龄、体重、健康与免疫情况，后续每次检测都归入同一档案。</p></div>
+        <div class="step"><div class="idx">02</div><h3>草料与饮水</h3><p>青贮与干草按批次入库，饮水定期检测。营养师按生长阶段调整精粗比，避免短期催重。</p></div>
+        <div class="step"><div class="idx">03</div><h3>轮牧与活动</h3><p>草场划分为多个轮牧区，按草层高度安排放牧，既保证牛只运动量，也保护草场恢复。</p></div>
+        <div class="step"><div class="idx">04</div><h3>熟化与分割</h3><p>屠宰后进入恒温熟化间，按部位分级分割，低温车间操作，减少二次污染与汁液流失。</p></div>
+        <div class="step"><div class="idx">05</div><h3>冷链与追溯</h3><p>冷鲜产品全程 0–4℃ 配送，包装附批次编号，可查询该批次的养殖记录与检测结论。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">NEWS</span>
+        <h2>牧场动态与精牛肉资讯</h2>
+        <p>记录精农虐精牛的季节管理、检测结果发布与行业观察，帮助客户了解每一批精牛肉背后的故事。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1000&q=70" alt="精农虐精牛冬季牧场草料储备现场" loading="lazy">
+          <div class="pad">
+            <span class="meta" style="font-size:.8rem;color:var(--amber);font-weight:700;letter-spacing:.06em;">2026 年 11 月 · 牧场记录</span>
+            <h3>冬季草料储备完成，精农虐精牛进入稳产阶段</h3>
+            <p>11 月下旬，精农虐精牛完成本年度青贮与干草入库，总量较去年增加约 12%，为冬季与早春的稳定供料留出余量。牧场负责人表示，今年调整了收割窗口，玉米青贮的干物质含量更接近理想区间，牛只采食状况也更平稳。同期，兽医团队完成了栏舍的保温改造与饮水管路检修，确保低温天气下饮水不结冰、采食不受影响。</p>
+            <p>同期发布的月度检测通报显示，本批次的精牛肉色泽、pH 值与系水力指标均处于常规区间，熟化间温度记录完整。精农虐精牛计划在 12 月中旬开放预约参观，欢迎家庭客户到牧场了解分区轮牧与饲草管理。</p>
+            <div class="card-actions" style="margin-top:.9rem">
+              <button class="mini" id="copyLink">🔗 复制本页链接</button>
+              <button class="mini" id="shareBtn">↗ 分享给朋友</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <span class="date">2026-10-18</span>
+            <h3>精级分级体系更新，新增熟化天数标注</h3>
+            <p>精农虐精牛对精牛肉分级体系作出调整：在原有部位与肌理等级之外，包装增加熟化天数标注，方便家庭用户判断煎烤与炖煮的适配度。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-09-06</span>
+            <h3>轮牧区扩至 11 个，草场恢复周期更从容</h3>
+            <p>经过春季补播与围栏调整，精农虐精牛轮牧区由 8 个增至 11 个，单区休牧时间延长，草层高度更容易维持在适合放牧的区间。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-07-22</span>
+            <h3>夏季应激管理：缩短转运环节，增加通风</h3>
+            <p>高温季节，精农虐精牛调整了牛只转运时段，避开正午时段装车，并在待宰区增设喷雾降温与通风设备，降低热应激对肉质的影响。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-05-30</span>
+            <h3>精牛肉礼盒上线节庆档，附批次追溯卡</h3>
+            <p>面向节庆馈赠场景，精农虐精牛推出四款部位的组合礼盒，每盒附一张可扫码查询的批次追溯卡，记录产地、熟化与检测信息。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>精农虐精牛常见问题</h2>
+        <p>关于精牛肉的选择、保存与配送，我们整理了客户问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>精农虐精牛的精牛肉和普通牛肉有什么区别？</summary>
+          <div class="ans">差别主要在饲草来源、生长节奏与熟化流程。精农虐精牛的自有草场提供可追溯饲草，牛只按自然生长阶段饲养，屠宰后进入恒温熟化间，按部位分级分割，再经 0–4℃ 冷链配送。这些环节叠加起来，体现在精牛肉的色泽、纹理与口感稳定性上。</div>
+        </details>
+        <details class="faq">
+          <summary>收到精牛肉后应该怎么保存？</summary>
+          <div class="ans">冷鲜产品建议在 0–4℃ 冷藏并于 3 天内食用；如需久存，可原包装分装后冷冻，-18℃ 以下保存 30 天内风味最佳。解冻时建议提前移至冷藏层缓慢解冻，避免反复冻融影响精牛肉的汁水与嫩度。</div>
+        </details>
+        <details class="faq">
+          <summary>精牛肉礼盒支持哪些配送方式？</summary>
+          <div class="ans">礼盒采用冷鲜冰袋加保温箱的方式配送，覆盖主要城市次日达线路。下单时可选择工作日或周末送达，节庆高峰会提前安排发货以避开物流拥堵，具体时效以下单页面的提示为准。</div>
+        </details>
+        <details class="faq">
+          <summary>如何查询我正在食用这一批精牛肉的养殖记录？</summary>
+          <div class="ans">包装上印有批次编号与二维码，扫码即可查看该批次对应的耳标范围、饲草来源、熟化天数与检测结论。精农虐精牛坚持批次记录与销售批次一一对应，便于客户核对。</div>
+        </details>
+        <details class="faq">
+          <summary>可以预约参观精农虐精牛的牧场吗？</summary>
+          <div class="ans">可以。精农虐精牛每月安排两次开放日，内容包括草场轮牧介绍、圈舍参观与分割车间外廊讲解。出于防疫考虑，参观需提前预约并遵守入场消毒流程，可填写页面下方表单登记。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约参观精农虐精牛牧场</h2>
+          <p>填写联系方式，我们将按开放日安排与您确认时间。您也可以直接在留言中告诉我们想了解的精牛肉部位或礼盒搭配。</p>
+          <p>牧场地址：内蒙古呼和浩特市托克托县生态牧场大道 8 号<br>服务时间：周一至周六 09:00–18:00</p>
+        </div>
+        <form class="cta-form" id="bookForm" novalidate>
+          <input type="text" id="nameInput" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="tel" id="phoneInput" placeholder="联系手机号" aria-label="联系手机号" required>
+          <input type="text" id="noteInput" placeholder="想了解的内容（选填）" aria-label="想了解的内容">
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>精农虐精牛</h4>
+        <p style="margin:0 0 .6rem;font-size:.9rem;">以有机生态养殖为基础，专注精牛肉的分级、熟化与分割，为客户提供可追溯的冷鲜精牛肉产品。</p>
+        <p style="margin:0;font-size:.88rem;">内蒙古呼和浩特市托克托县生态牧场大道 8 号</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#process">养殖标准</a></li>
+          <li><a href="#news">牧场动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品与服务</h4>
+        <ul>
+          <li><a href="#products">精切牛腩</a></li>
+          <li><a href="#products">雪花牛上脑</a></li>
+          <li><a href="#products">谷饲西冷牛排</a></li>
+          <li><a href="#products">精牛肉礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：0471-820-6600</li>
+          <li>邮箱：hello@jingnongnujingniu.com</li>
+          <li><a href="#contact">预约参观</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精农虐精牛 版权所有</span>
+      <span>精农虐精牛 · 有机生态养殖 · 精牛肉全程可追溯</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 产品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQ = !q || name.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '共 ' + visible + ' 款产品' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyState.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n;
+      showToast(liked ? '已为这款精牛肉点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '精农虐精牛：有机生态养殖与精牛肉全程可追溯',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 预约表单 */
+  var bookForm = document.getElementById('bookForm');
+  var formMsg = document.getElementById('formMsg');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    var phone = document.getElementById('phoneInput').value.trim();
+    if(!name){
+      formMsg.textContent = '请填写您的称呼。';
+      document.getElementById('nameInput').focus();
+      return;
+    }
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      formMsg.textContent = '请填写正确的 11 位手机号。';
+      document.getElementById('phoneInput').focus();
+      return;
+    }
+    formMsg.textContent = '预约已提交，我们会在一个工作日内与您联系确认参观时间。';
+    bookForm.reset();
+    showToast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
